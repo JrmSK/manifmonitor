@@ -725,7 +725,7 @@ setInterval(tickNow, 1000);
    - toutes les 2 min, l'API GitHub donne le dernier commit (exact, mais limité à 60 appels/h par IP) → data.js figé à ce commit ;
    - toutes les 30 s entre deux, data.js @main sur raw.githubusercontent (cache 1 à 5 min, sans quota) ;
    - en local : data.js à côté de la page. */
-const REPO = "Jrm-EDM/manifmonitor";
+const REPO = "JrmSK/manifmonitor";
 let lastSha = null, lastApi = 0;
 function applyData() { if (window.MANIF_DATA.meta.updated !== D.meta.updated) { D = window.MANIF_DATA; render(); } }
 async function runRemote(url) {
